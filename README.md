@@ -1,4 +1,4 @@
-### lovyou
+# LovYou Couple Pages
 
 - Integrated product with Stripe
 - Unlock custom page after successful payment
